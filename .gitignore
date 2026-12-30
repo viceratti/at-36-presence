@@ -1,0 +1,6 @@
+# Só as imagens e a apresentação vão para o repositório; o código fica local.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE.md
+!/assets/
