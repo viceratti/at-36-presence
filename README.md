@@ -23,6 +23,8 @@ Aqui ficam as imagens que aparecem no perfil do Discord enquanto a ATHEXI é des
 | <img src="assets/robo/escrevendo.gif" width="180"><br>Escrevendo | <img src="assets/robo/lendo.gif" width="180"><br>Lendo | <img src="assets/robo/erro.gif" width="180"><br>Caçando um erro |
 | <img src="assets/robo/depurando.gif" width="180"><br>Depurando | <img src="assets/robo/segredo.gif" width="180"><br>Arquivo secreto: não olha | <img src="assets/robo/sucesso.gif" width="180"><br>Commit feito |
 | <img src="assets/robo/push.gif" width="180"><br>Push enviado | <img src="assets/robo/dormindo.gif" width="180"><br>Cochilando | <img src="assets/robo/rust.gif" width="180"><br>Lendo Rust |
+| <img src="assets/robo/dancando.gif" width="180"><br>Ouvindo música | <img src="assets/robo/comendo.gif" width="180"><br>Comendo | <img src="assets/robo/conversando.gif" width="180"><br>Conversando |
+| <img src="assets/robo/cafe.gif" width="180"><br>Pausa para o café | <img src="assets/robo/ausente.gif" width="180"><br>Ausente | |
 
 ## O que tem aqui
 
